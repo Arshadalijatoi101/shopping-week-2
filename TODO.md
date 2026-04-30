@@ -1,0 +1,2 @@
+- [x] Add footer section to index.html before </body>
+- [x] Add CSS styles for #footer in style.css
